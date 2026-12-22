@@ -1,0 +1,37 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Node.js / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.npm/
+.vite/
+coverage/
+npm-debug.log*
+
+# Java / Maven
+target/
+backend/target/
+*.class
+*.jar
+
+# Local Maven distributions (do not commit bundled tools)
+backend/apache-maven-*/
+backend/maven.zip
+
+# IDE / OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
